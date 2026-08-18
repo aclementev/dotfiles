@@ -7,3 +7,12 @@ karabiner/
 
 # Editor/tool backup files
 *.bak
+
+# Hunk runtime state
+hunk/.config/hunk/state.json
+
+# Herdr runtime files
+herdr/.config/herdr/.plugins.lock
+herdr/.config/herdr/*.log
+herdr/.config/herdr/*.sock
+herdr/.config/herdr/session.json
