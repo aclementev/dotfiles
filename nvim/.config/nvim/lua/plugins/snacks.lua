@@ -72,7 +72,7 @@ return {
       { "<Leader>fe", function() Snacks.picker.diagnostics_buffer() end, desc = "Find diagnostics (Buffer)" },
       { "<Leader>fp", function() Snacks.picker.pickers() end, desc = "Find all pickers" },
       { "<Leader>fE", function() Snacks.picker.diagnostics() end, desc = "Find diagnostics" },
-      { "<Leader>fe", function() Snacks.picker.icons() end, desc = "Find emoji" },
+      { "<Leader>fi", function() Snacks.picker.icons() end, desc = "Find emoji" },
       { "<Leader>rr", function() Snacks.picker.grep() end, desc = "Live Grep" },
       {
         "<Leader>rd",
