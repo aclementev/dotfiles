@@ -20,7 +20,8 @@ return {
         ["<C-c>"] = { "actions.close", mode = "n" },
         -- This is a modification of the default <C-l> one
         ["<C-r>"] = "actions.refresh",
-        ["-"] = { "actions.parent", mode = "n" },
+        -- Not "-": it's the localleader, so neovim would wait out timeoutlen on every press
+        ["<BS>"] = { "actions.parent", mode = "n" },
         ["_"] = { "actions.open_cwd", mode = "n" },
         ["`"] = { "actions.cd", mode = "n" },
         ["~"] = { "actions.cd", opts = { scope = "tab" }, mode = "n" },
